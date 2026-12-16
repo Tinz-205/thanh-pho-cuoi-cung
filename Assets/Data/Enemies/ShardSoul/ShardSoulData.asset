@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 169295b434b1a744fb6c13713b3059a6, type: 3}
+  m_Name: ShardSoulData
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  displayName: "Qu\u1EF7 M\u1EA3nh H\u1ED3n"
+  description: "C\u1EADn chi\u1EBFn, tr\xE2u v\xE0 \xE1p s\xE1t li\xEAn t\u1EE5c.
+    C\xF3 gi\xE1p nh\u1EB9."
+  maxHealth: 140
+  moveSpeed: 3
+  chaseSpeedMultiplier: 1.25
+  attackMultiplier: 1
+  defense: 0.1
+  knockbackResistance: 0.3
+  isFlying: 0
+  isBoss: 0
+  detectionRange: 10
+  attackRange: 2
+  detectionYThreshold: 2
+  wanderRange: 10
+  moveSet:
+  - {fileID: 11400000, guid: 492a5a17640040142a2e153ec6060494, type: 2}
+  eliteChance: 0.1
+  eliteHealthMultiplier: 1.8
+  eliteAttackMultiplier: 1.3
+  eliteColor: {r: 1, g: 0.72, b: 0.45, a: 1}
+  phase2HealthRatio: 0.5
+  phase2SpeedMultiplier: 1.25
+  phase2AttackMultiplier: 1.2
+  loot: {fileID: 11400000, guid: 5212b4aeefd1b8c489808782ff857b11, type: 2}
+  eliteLoot: {fileID: 11400000, guid: e468452c3550a234ea89c44a0f889eb5, type: 2}

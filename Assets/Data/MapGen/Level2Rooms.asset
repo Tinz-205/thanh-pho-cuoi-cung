@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c86b3f8757d1b544ca8a868cb9bd6950, type: 3}
+  m_Name: Level2Rooms
+  m_EditorClassIdentifier: Assembly-CSharp::MapGen.Pattern.PatternRegistry
+  patterns:
+  - {fileID: 8815123143000996964, guid: b9beff948941f2c41a7b76d906cf5045, type: 3}
+  - {fileID: 6239098284667294449, guid: f8631fb726346fc4cbecb73b8452fc5a, type: 3}
+  - {fileID: 7622630585082343079, guid: 26f3dc437c0ad4142b4673345f0cc40e, type: 3}
+  - {fileID: 3928016699865064495, guid: 0c7907c44b6f7514691f5b95026d19f1, type: 3}
+  - {fileID: 1802192586816349056, guid: 6bd5541b4d15a474fa5815e4070d4b9e, type: 3}
+  - {fileID: 5600679969613733612, guid: 15c36c082df4107449bb3f2fcd4b56b4, type: 3}
+  - {fileID: 240606497822197932, guid: 67fbd92c9ca84ce4d9dadc2c4d1ddb97, type: 3}
+  - {fileID: 6575499227176539742, guid: cd0091e17d377364280a185fc84ddaae, type: 3}
+  - {fileID: 1068823069673951844, guid: 05c126d4c6846d443a79d53cd9326fcf, type: 3}
+  - {fileID: 688601408753353894, guid: 9e7141f17f04fb94f874f8019b4b8cce, type: 3}

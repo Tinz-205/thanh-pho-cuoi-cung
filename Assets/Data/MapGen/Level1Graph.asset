@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a681446c3f8f81545bf5edf6cc4a90bc, type: 3}
+  m_Name: Level1Graph
+  m_EditorClassIdentifier: Assembly-CSharp::MapGen.Graph.LevelGraph
+  nodes:
+  - nodeId: ab8f6062-0afa-47e8-b2be-3dd4d3535382
+    requiredType: 0
+    editorPosition: {x: 177, y: 278}
+  - nodeId: a4004175-04ad-443d-b895-3980a7179719
+    requiredType: 1
+    editorPosition: {x: 457, y: 274}
+  - nodeId: a3884ff7-c1c4-49fe-b292-96c288b16457
+    requiredType: 5
+    editorPosition: {x: 732, y: 250}
+  - nodeId: 01c9654f-9fcb-406d-a4ea-a4cf44da43bb
+    requiredType: 1
+    editorPosition: {x: 502, y: 521}
+  - nodeId: c7146e25-d5cc-4d89-80b8-82654b7bcac6
+    requiredType: 5
+    editorPosition: {x: 248, y: 473}
+  - nodeId: c109e884-32f0-42a4-a5aa-b3d8e8043e19
+    requiredType: 5
+    editorPosition: {x: 700, y: 524}
+  - nodeId: 96e05d5a-9967-4a0e-8fc2-f9c0ca7f1e41
+    requiredType: 4
+    editorPosition: {x: 2059, y: 221}
+  - nodeId: 3b08dfb8a70ac1c4f845b67e8d7a1852
+    requiredType: 5
+    editorPosition: {x: 1802, y: 221}
+  - nodeId: 812f81ce15e3e9d4ab25f3ccededbe94
+    requiredType: 1
+    editorPosition: {x: 1583, y: 221}
+  - nodeId: b9eac9de5dbe78c48bf9e5eb5f6cfcbf
+    requiredType: 1
+    editorPosition: {x: 1324, y: 250}
+  - nodeId: 499397da41936884c8a14598cfc6fce1
+    requiredType: 1
+    editorPosition: {x: 1013, y: 250}
+  - nodeId: 9c84acb4f8bf23c4da5b41943f85d06f
+    requiredType: 1
+    editorPosition: {x: 1081, y: -35}
+  - nodeId: f087b7628d55e2f4298ecd0c37bcac80
+    requiredType: 5
+    editorPosition: {x: 800, y: 64}
+  - nodeId: c7c08b71bb358974d944d770990b5cb5
+    requiredType: 5
+    editorPosition: {x: 1525, y: -195}
+  edges:
+  - fromNodeId: ab8f6062-0afa-47e8-b2be-3dd4d3535382
+    fromDirection: 3
+    toNodeId: a4004175-04ad-443d-b895-3980a7179719
+    toDirection: 2
+  - fromNodeId: a4004175-04ad-443d-b895-3980a7179719
+    fromDirection: 3
+    toNodeId: a3884ff7-c1c4-49fe-b292-96c288b16457
+    toDirection: 2
+  - fromNodeId: a4004175-04ad-443d-b895-3980a7179719
+    fromDirection: 1
+    toNodeId: 01c9654f-9fcb-406d-a4ea-a4cf44da43bb
+    toDirection: 0
+  - fromNodeId: c7146e25-d5cc-4d89-80b8-82654b7bcac6
+    fromDirection: 3
+    toNodeId: 01c9654f-9fcb-406d-a4ea-a4cf44da43bb
+    toDirection: 2
+  - fromNodeId: 01c9654f-9fcb-406d-a4ea-a4cf44da43bb
+    fromDirection: 3
+    toNodeId: c109e884-32f0-42a4-a5aa-b3d8e8043e19
+    toDirection: 2
+  - fromNodeId: 812f81ce15e3e9d4ab25f3ccededbe94
+    fromDirection: 3
+    toNodeId: 3b08dfb8a70ac1c4f845b67e8d7a1852
+    toDirection: 2
+  - fromNodeId: 3b08dfb8a70ac1c4f845b67e8d7a1852
+    fromDirection: 3
+    toNodeId: 96e05d5a-9967-4a0e-8fc2-f9c0ca7f1e41
+    toDirection: 2
+  - fromNodeId: a3884ff7-c1c4-49fe-b292-96c288b16457
+    fromDirection: 3
+    toNodeId: 499397da41936884c8a14598cfc6fce1
+    toDirection: 2
+  - fromNodeId: 499397da41936884c8a14598cfc6fce1
+    fromDirection: 3
+    toNodeId: b9eac9de5dbe78c48bf9e5eb5f6cfcbf
+    toDirection: 2
+  - fromNodeId: b9eac9de5dbe78c48bf9e5eb5f6cfcbf
+    fromDirection: 3
+    toNodeId: 812f81ce15e3e9d4ab25f3ccededbe94
+    toDirection: 2
+  - fromNodeId: 9c84acb4f8bf23c4da5b41943f85d06f
+    fromDirection: 1
+    toNodeId: b9eac9de5dbe78c48bf9e5eb5f6cfcbf
+    toDirection: 0
+  - fromNodeId: f087b7628d55e2f4298ecd0c37bcac80
+    fromDirection: 3
+    toNodeId: 9c84acb4f8bf23c4da5b41943f85d06f
+    toDirection: 2
+  - fromNodeId: 9c84acb4f8bf23c4da5b41943f85d06f
+    fromDirection: 3
+    toNodeId: c7c08b71bb358974d944d770990b5cb5
+    toDirection: 2

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ac83bf212b99f0499fe2aaee1f5a4e6, type: 3}
+  m_Name: L4.2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
+  lines:
+  - speaker: {fileID: 11400000, guid: 3f69d7db9cea6f74a9ca882c923cfa5e, type: 2}
+    text: "Cu\u1ED1i c\xF9ng c\u0169ng \u0111\u1EBFn r\u1ED3i \xE0?"
+  - speaker: {fileID: 11400000, guid: 806ad3b6bc20e944095911dec902c688, type: 2}
+    text: "C\xF3 gi\u1ECFi th\xEC \u0111\xE1nh v\u1EDBi ta n\xE0y!"
+  - speaker: {fileID: 11400000, guid: 3f69d7db9cea6f74a9ca882c923cfa5e, type: 2}
+    text: "B\u1EA1i t\u01B0\u1EDBng, kh\xF4ng th\xE8m ch\u1EA5p!"

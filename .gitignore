@@ -1,0 +1,36 @@
+# Unity tự tạo lại
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Bản build (đưa lên mục Releases, không đưa vào repo)
+/[Bb]uild/
+/[Bb]uilds/
+
+# Sao lưu và kho asset cá nhân
+/_SaoLuu/
+/_KhoAsset/
+/_to_delete/
+/Claude outputs/
+
+# IDE và công cụ khác
+.vs/
+.vscode/
+.idea/
+.plastic/
+ignore.conf
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.suo
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+Desktop.ini

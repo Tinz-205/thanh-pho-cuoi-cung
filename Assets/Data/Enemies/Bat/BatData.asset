@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 169295b434b1a744fb6c13713b3059a6, type: 3}
+  m_Name: BatData
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  displayName: "D\u01A1i B\xF3ng \u0110\xEAm"
+  description: "Bay l\u01B0\u1EE3n gi\u1EEF kho\u1EA3ng c\xE1ch r\u1ED3i lao th\u1EB3ng
+    v\xE0o ng\u01B0\u1EDDi ch\u01A1i. \xCDt m\xE1u, d\u1EC5 b\u1ECB \u0111\u1EA9y
+    l\xF9i."
+  maxHealth: 45
+  moveSpeed: 4
+  chaseSpeedMultiplier: 1.4
+  attackMultiplier: 1
+  defense: 0
+  knockbackResistance: 0
+  isFlying: 1
+  isBoss: 0
+  detectionRange: 9
+  attackRange: 4
+  detectionYThreshold: 5
+  wanderRange: 3
+  moveSet:
+  - {fileID: 11400000, guid: 0d8c8bed45d9ef041ba42eaf6a5c99b5, type: 2}
+  eliteChance: 0.06
+  eliteHealthMultiplier: 1.8
+  eliteAttackMultiplier: 1.3
+  eliteColor: {r: 1, g: 0.72, b: 0.45, a: 1}
+  phase2HealthRatio: 0.5
+  phase2SpeedMultiplier: 1.25
+  phase2AttackMultiplier: 1.2
+  loot: {fileID: 11400000, guid: 6acdeed00e3eabd4898ae0df12979e2f, type: 2}
+  eliteLoot: {fileID: 11400000, guid: e468452c3550a234ea89c44a0f889eb5, type: 2}

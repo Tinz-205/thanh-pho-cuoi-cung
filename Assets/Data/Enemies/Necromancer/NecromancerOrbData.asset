@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7cc677f8fa9db4548b25b841836837e3, type: 3}
+  m_Name: NecromancerOrbData
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyProjectileData
+  projectileThing: {fileID: 8146030133404436049, guid: a9fb19156b84dac41b1d6280ef8a433e, type: 3}
+  damage: 28
+  lifeTime: 6
+  impactVFX: {fileID: 0}
+  movementStrategy: {fileID: 11400000, guid: 21d9ac307e771ca438e59dd9409692ee, type: 2}

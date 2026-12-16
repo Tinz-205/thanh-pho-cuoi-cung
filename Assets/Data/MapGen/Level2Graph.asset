@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a681446c3f8f81545bf5edf6cc4a90bc, type: 3}
+  m_Name: Level2Graph
+  m_EditorClassIdentifier: Assembly-CSharp::MapGen.Graph.LevelGraph
+  nodes:
+  - nodeId: bef2d49ad2ffc5d4ab2a523685e34fc4
+    requiredType: 0
+    editorPosition: {x: -794, y: 306}
+  - nodeId: 2efec398cb4705d489d0c39f141d12df
+    requiredType: 5
+    editorPosition: {x: -546, y: 306}
+  - nodeId: 29827ea4786164f43ac366372712f546
+    requiredType: 1
+    editorPosition: {x: -292, y: 306}
+  - nodeId: f9c1886e91bc58046b7b0e34826e833c
+    requiredType: 1
+    editorPosition: {x: -35, y: 306}
+  - nodeId: 3a74a6804fd8a104ab94855c93fbf6cb
+    requiredType: 1
+    editorPosition: {x: 531, y: 306}
+  - nodeId: e34c4c254fa19c245915f916a331f640
+    requiredType: 5
+    editorPosition: {x: 808, y: 306}
+  - nodeId: a7beef33186641d43a4770b11cf59a9f
+    requiredType: 4
+    editorPosition: {x: 1096, y: 306}
+  - nodeId: 44539feefffff284896ff823b9c3b7c0
+    requiredType: 2
+    editorPosition: {x: 264, y: 306}
+  edges:
+  - fromNodeId: bef2d49ad2ffc5d4ab2a523685e34fc4
+    fromDirection: 3
+    toNodeId: 2efec398cb4705d489d0c39f141d12df
+    toDirection: 2
+  - fromNodeId: 2efec398cb4705d489d0c39f141d12df
+    fromDirection: 3
+    toNodeId: 29827ea4786164f43ac366372712f546
+    toDirection: 2
+  - fromNodeId: 29827ea4786164f43ac366372712f546
+    fromDirection: 3
+    toNodeId: f9c1886e91bc58046b7b0e34826e833c
+    toDirection: 2
+  - fromNodeId: 3a74a6804fd8a104ab94855c93fbf6cb
+    fromDirection: 3
+    toNodeId: e34c4c254fa19c245915f916a331f640
+    toDirection: 2
+  - fromNodeId: e34c4c254fa19c245915f916a331f640
+    fromDirection: 3
+    toNodeId: a7beef33186641d43a4770b11cf59a9f
+    toDirection: 2
+  - fromNodeId: f9c1886e91bc58046b7b0e34826e833c
+    fromDirection: 3
+    toNodeId: 44539feefffff284896ff823b9c3b7c0
+    toDirection: 2
+  - fromNodeId: 44539feefffff284896ff823b9c3b7c0
+    fromDirection: 3
+    toNodeId: 3a74a6804fd8a104ab94855c93fbf6cb
+    toDirection: 2
